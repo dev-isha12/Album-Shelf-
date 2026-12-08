@@ -2,6 +2,10 @@
 
 A cinematic interactive album shelf for The Weeknd, built in Next.js with pop-out CDs, rotating playback animations, and a moody dark/light listening experience.
 
+## Live Site
+
+https://leon-vasari-vhs.vercel.app
+
 ## Demo
 
 <video src="./public/media/recording.mp4" controls width="100%"></video>
