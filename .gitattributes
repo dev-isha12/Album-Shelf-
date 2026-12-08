@@ -1,0 +1,7 @@
+# Keep GitHub's language bar focused on source code.
+public/** linguist-generated=true
+*.zip linguist-generated=true
+*.mp4 linguist-generated=true
+*.png linguist-generated=true
+*.html linguist-generated=true
+package-lock.json linguist-generated=true
