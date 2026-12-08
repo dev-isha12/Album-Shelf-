@@ -16,10 +16,6 @@ Interactive Next.js version of the album shelf. Click an album to slide the CD o
 
 ## Open Locally
 
-For the instant no-Terminal version, double-click `index.html`.
-
-For the React/Next.js version, use the launcher below.
-
 On macOS, double-click `open-local.command`.
 
 Or run these commands in Terminal:
