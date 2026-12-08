@@ -1,0 +1,14 @@
+.DS_Store
+node_modules/
+.next/
+out/
+
+# Local recordings and temporary exports
+*.mov
+weeknd-shelf-recording.mp4
+weeknd-screen-recording-with-audio.mov
+
+# Environment files
+.env
+.env.local
+.vercel/
